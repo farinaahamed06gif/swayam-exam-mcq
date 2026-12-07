@@ -46,7 +46,7 @@ MERGED ASSIGNMENT MCQ'S
 
 ## MCQ FROM WEEK 04
 ### combining all the topics in one file
-🌟🌟[ Oral Communication: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI) 
+🌟🌟[ Oral Communication ,The Audience, Objective, and Message (AOM) Framework: Multiple Choice Questions](https://share.gemini.google/zMvVBZp8bBiI) 
 
 ## MCQ FROM WEEK 05
 🌟[ The Four P's of Presentation (Planning, Preparation, Practice, Performance)](https://share.gemini.google/JuMD7XnEXN4g)
